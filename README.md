@@ -16,7 +16,7 @@
 
 - 🎓 **B.E. Information Technology** @ Velammal College of Engineering & Technology, Madurai (2024–2028 · CGPA **8.4**)
 - ⚙️ Backend-focused developer: **Java, Spring Boot, Python, FastAPI**
-- 🤖 I build **AI-powered apps** with RAG, vector search and machine learning
+- 🤖 I build **AI-powered apps** with RAG and machine learning
 - 💼 Ex-Intern @ **ShadowFox** (Frontend, Jul 2026) · **SASTRA University** (Industrial IoT, Dec 2025)
 - 🔭 Currently looking for **Software / Backend / AI internships** (remote)
 - ⚡ Fun fact: I learn fastest by shipping real projects
@@ -33,7 +33,6 @@
   <img src="https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
   <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
-  <img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Machine_Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
   <img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge&logo=openai&logoColor=white" />
 </p>
@@ -49,7 +48,7 @@
 #### 🧠 DeskMind
 AI help-desk assistant that answers questions using **RAG** over a knowledge base.
 
-`Python` `FastAPI` `PostgreSQL` `pgvector` `React`
+`Python` `FastAPI` `PostgreSQL` `React`
 </td>
 <td width="50%" valign="top">
 
