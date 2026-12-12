@@ -12,7 +12,8 @@ Backend & AI-focused developer: Java · Spring Boot · Python · FastAPI · Reac
 | Project | What it does | Stack |
 |---|---|---|
 | **DeskMind** | AI-powered help desk assistant with RAG over a knowledge base | Python · FastAPI · PostgreSQL · pgvector · React |
-| [**Alignment Radar**](https://github.com/navinbalajim-crypto/Alignment-Radar) | ML-based analysis project | Python · scikit-learn |
+| [**Alignment Radar**](https://github.com/navinbalajim-crypto/Alignment-Radar) | Real-time team chat that flags vague deadlines and missing owners, then suggests clarifying questions | Python · NLP |
+| [**G13 Meeting-to-Action Agent**](https://github.com/navinbalajim-crypto/AI_CALL_MEETING) | Turns meetings into decisions, action items, owners and deadlines | JavaScript · AI |
 | [**AI Call Intelligence**](https://github.com/navinbalajim-crypto/AI-CALL-INTELLIGENCE) | Smart assistant for vendor–distributor call insights | TypeScript |
 | [**HomeFix**](https://github.com/navinbalajim-crypto/homefix-backend) | Household-worker finding app with a REST API backend | JavaScript · Node |
 | [**ShadowFox Internship**](https://github.com/navinbalajim-crypto/ShadowFox) | Web dev tasks: portfolio, MI FanZone, dental clinic site | React · JavaScript |
